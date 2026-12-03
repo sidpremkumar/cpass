@@ -1,0 +1,6 @@
+.DS_Store
+/cpass
+/dist/
+*.cpass
+.env
+.claude/settings.local.json
